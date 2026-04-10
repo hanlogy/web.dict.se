@@ -11,7 +11,8 @@ export default function Home() {
         height={20}
         priority
       />
-      <div className="mt-8 text-2xl">Coming soon!</div>
+      <div className="mt-8 text-2xl">Work in progress</div>
+      <div className="mt-3">Follow development at <a href="https://github.com/hanlogy/dict.se">https://github.com/hanlogy/dict.se</a></div>
     </div>
   );
 }
